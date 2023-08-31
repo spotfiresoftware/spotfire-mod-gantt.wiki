@@ -1,23 +1,23 @@
-This Mod for TIBCO Spotfire® can be used to visualizes various categories into time series. Gantt charts illustrate the start and finish time in time period blocks.
+This Mod for Spotfire® can be used to visualizes various categories into time series. Gantt charts illustrate the start and finish time in time period blocks.
 
 Gantt charts are often used in project management as one of the most popular and useful ways of showing activities displayed against time. On the left of the chart is a list of the activities and along the top is a suitable time scale. Each activity is represented by a bar; the position and length of the bar reflects the start date, duration and end date of the activity.
 
 # Installation
 
-## Opening the visualization in TIBCO Spotfire® Analyst
+## Opening the visualization in Spotfire® Analyst
 
-1. From this repository [Releases section](https://github.com/tibcoSoftware/spotfire-mod-gantt/releases), locate and download the .mod file.
-2. Drag the .mod file into an analysis in TIBCO Spotfire® Analyst.
+1. From this repository [Releases section](https://github.com/spotfiresoftware/spotfire-mod-gantt/releases), locate and download the .mod file.
+2. Drag the .mod file into an analysis in Spotfire® Analyst.
 
-For information on how to use and share visualizations mods, [read the TIBCO Spotfire® documentation](https://docs.tibco.com/pub/sfire-analyst/latest/doc/html/en-US/TIB_sfire-analyst_UsersGuide/modvis/modvis_what_is_a_visualization_mod_.htm).
+For information on how to use and share visualizations mods, [read the Spotfire® documentation](https://docs.tibco.com/pub/sfire-analyst/latest/doc/html/en-US/TIB_sfire-analyst_UsersGuide/modvis/modvis_what_is_a_visualization_mod_.htm).
 
-## Running the project in TIBCO Spotfire®
+## Running the project in Spotfire®
 
-1. From this repository [Releases section](https://github.com/tibcoSoftware/spotfire-mod-gantt/releases), locate and download the source code.
-2. [Build the project](https://github.com/tibcoSoftware/spotfire-mod-gantt) in your preferred code editor. [Microsoft Visual Studio Code](https://code.visualstudio.com) is highly recommended.
-3. Open an analysis in TIBCO Spotfire® and select Tools > Development > Create visualization mod from the menubar to connect to the project.
+1. From this repository [Releases section](https://github.com/spotfiresoftware/spotfire-mod-gantt/releases), locate and download the source code.
+2. [Build the project](https://github.com/spotfiresoftware/spotfire-mod-gantt) in your preferred code editor. [Microsoft Visual Studio Code](https://code.visualstudio.com) is highly recommended.
+3. Open an analysis in Spotfire® and select Tools > Development > Create visualization mod from the menubar to connect to the project.
 
-For information on how to get started with visualization mod development, [read the TIBCO Spotfire® documentation](https://docs.tibco.com/pub/sfire-analyst/latest/doc/html/en-US/TIB_sfire-analyst_UsersGuide/modvis/modvis_how_to_use_a_visualization_mod.htm).
+For information on how to get started with visualization mod development, [read the Spotfire® documentation](https://docs.tibco.com/pub/sfire-analyst/latest/doc/html/en-US/TIB_sfire-analyst_UsersGuide/modvis/modvis_how_to_use_a_visualization_mod.htm).
 
 # Data Requirement
 
